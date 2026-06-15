@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Meqdad Falah 👋
 
-<!--
-**MB-FALAH/MB-FALAH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Engineering Student
+🎨 UI/UX Designer & Graphic Designer
+⚛️ React Developer
+🚀 Passionate About Web Development & Modern Technologies
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Software Engineering student with experience in frontend development, UI/UX design, and graphic design. I enjoy creating modern, responsive, and user-focused digital experiences through clean code and creative design.
+
+## Skills
+
+* React.js
+* JavaScript (ES6+)
+* HTML5 & CSS3
+* Tailwind CSS
+* UI/UX Design
+* Adobe Photoshop
+* Adobe Illustrator
+* Responsive Web Design
+
+## Currently Learning
+
+* Full-Stack Development
+* Node.js
+* MySQL
+* Software Architecture
+
+## Goals
+
+* Build impactful software products
+* Contribute to open-source projects
+* Grow as a professional software engineer
+
+📫 Email: [meqdad.f.63@gmail.com](mailto:meqdad.f.63@gmail.com)
